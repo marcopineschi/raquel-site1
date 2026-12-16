@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 920" role="img" aria-labelledby="title desc">
+  <title id="title">Família descobrindo novos alimentos</title>
+  <desc id="desc">Ilustração de uma mãe e uma criança à mesa, compartilhando uma refeição.</desc>
+  <defs><linearGradient id="wall" x1="0" y1="0" x2="0.8" y2="1"><stop stop-color="#edf0e7"/><stop offset="1" stop-color="#cbd7c7"/></linearGradient><linearGradient id="top" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d99777"/><stop offset="1" stop-color="#bb795f"/></linearGradient></defs>
+  <rect width="760" height="920" fill="url(#wall)"/>
+  <circle cx="592" cy="190" r="112" fill="#f1dfc7" opacity=".85"/><path d="M0 521c134-63 210 12 322-20 131-38 243-133 438-52v471H0z" fill="#dce4d7"/>
+  <path d="M70 92h230v319H70z" fill="#faf6ec"/><path d="M92 114h186v277H92z" fill="#d4e1d2"/><path d="M185 114v277M92 250h186" stroke="#f9f5ea" stroke-width="10"/>
+  <path d="M57 679h648v32H57z" fill="#ae8060"/><path d="M101 711h27v151h-27zM634 711h27v151h-27z" fill="#8c644c"/>
+  <!-- adult -->
+  <path d="M128 679c18-121 25-186 82-222 45-28 111-30 157-1 50 32 65 107 74 223z" fill="#657c5b"/>
+  <ellipse cx="305" cy="330" rx="95" ry="115" fill="#c98967"/>
+  <path d="M213 339c-18-87 20-164 85-176 72-14 121 38 111 117-3 21-13 49-24 65-5-47-22-71-50-91-31 41-70 64-122 66z" fill="#45372f"/>
+  <path d="M270 340c8 5 15 5 22 0m47 0c8-5 15-4 22 1" stroke="#61483d" stroke-width="5" stroke-linecap="round" fill="none"/><path d="M302 368c7 7 15 7 23 0" stroke="#8e594b" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <!-- child -->
+  <path d="M433 674c9-101 16-157 53-183 37-26 95-25 130 0 38 28 44 90 51 183z" fill="url(#top)"/>
+  <ellipse cx="552" cy="379" rx="74" ry="84" fill="#d89a77"/><path d="M479 374c-4-62 24-103 73-106 47-3 82 38 76 85-15-27-30-38-54-42-26 26-55 44-95 43z" fill="#523d32"/>
+  <path d="M523 388c6 4 11 4 16 0m30 0c5-3 10-3 15 1" stroke="#6b4b3c" stroke-width="4" stroke-linecap="round" fill="none"/><path d="M541 411c6 5 11 5 16 0" stroke="#9e5e4e" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+  <!-- arms and shared plate -->
+  <path d="M369 572c42 15 65 42 94 75 21 24 35 32 59 34 19 2 29-14 19-27-20-21-42-30-58-49-26-30-51-61-87-78z" fill="#c98967"/>
+  <path d="M464 584c-16 16-28 34-36 53-7 17 4 30 18 27 23-5 39-17 54-29 19-15 38-24 59-25l-5-51c-33-1-60 7-90 25z" fill="#d89a77"/>
+  <ellipse cx="386" cy="624" rx="87" ry="27" fill="#fff9ed"/><ellipse cx="386" cy="620" rx="70" ry="17" fill="#e9d2af"/><circle cx="359" cy="615" r="11" fill="#7d9364"/><circle cx="390" cy="617" r="12" fill="#d89964"/><circle cx="420" cy="614" r="10" fill="#b55e48"/>
+  <path d="M91 516c-26-35-31-65-13-78 37 20 48 49 27 85M82 577c-39-4-64-20-58-40 39-7 66 7 78 39M650 145c19-30 42-41 56-29-7 31-27 47-58 45" fill="#91a381"/>
+</svg>
+
